@@ -93,7 +93,7 @@ struct FloorView: View {
                 } label: {
                     RosterRow(position: viewModel.position(of: seller), seller: seller)
                 }
-                .tint(.primary)
+                .tint(Color.primary)
                 .swipeActions(edge: .trailing) {
                     Button("Remove", systemImage: "trash", role: .destructive) {
                         viewModel.requestRemoval(of: seller)

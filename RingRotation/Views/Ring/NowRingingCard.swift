@@ -62,7 +62,7 @@ struct NowRingingCard: View {
                     .frame(maxWidth: .infinity, minHeight: 64)
             }
             .buttonStyle(.borderedProminent)
-            .tint(.white)
+            .tint(Color.white)
             .foregroundStyle(Theme.hero)
             .clipShape(RoundedRectangle(cornerRadius: 14))
 
@@ -79,7 +79,7 @@ struct NowRingingCard: View {
                 }
             }
             .buttonStyle(.bordered)
-            .tint(.white)
+            .tint(Color.white)
             .font(.body.weight(.semibold))
         }
     }

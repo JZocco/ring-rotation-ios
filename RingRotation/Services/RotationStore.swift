@@ -10,7 +10,6 @@ final class RotationStore {
     private(set) var rotation: Rotation
     private var undoStack: [Rotation] = []
 
-    @ObservationIgnored
     private let persistence: RotationPersisting
 
     static let undoLimit = 25

@@ -24,7 +24,6 @@ struct SellerDraft: Identifiable, Equatable {
 /// the ring log and starting a new shift.
 @Observable
 final class FloorViewModel {
-    @ObservationIgnored
     private let store: RotationStore
 
     // Add form

@@ -14,7 +14,7 @@ struct BannerView: View {
                 Button("Undo") { onUndo() }
                     .font(.subheadline.weight(.semibold))
                     .buttonStyle(.bordered)
-                    .tint(.white)
+                    .tint(Color.white)
             }
         }
         .foregroundStyle(.white)

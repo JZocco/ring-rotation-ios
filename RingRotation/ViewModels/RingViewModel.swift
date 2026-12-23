@@ -5,7 +5,6 @@ import Observation
 /// confirm / skip / break actions and the sales stats.
 @Observable
 final class RingViewModel {
-    @ObservationIgnored
     private let store: RotationStore
 
     /// The confirmation currently shown, if any.
